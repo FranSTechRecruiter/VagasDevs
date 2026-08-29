@@ -4,6 +4,8 @@ Espaço para a divulgação de vagas para devs via issues do Github.
 ### Vagas disponíveis em:
 https://github.com/FranSTechRecruiter/VagasDevs/issues
 
+Você também pode [pesquisar e filtrar as vagas deste repositório no openings.dev](https://openings.dev/communities/FranSTechRecruiter/VagasDevs). Cada resultado leva à issue original, com os detalhes atualizados e as instruções para candidatura.
+
 # Atenção Devs ⚠️
 
 - Leiam atentamente todas as descrições da vaga de seu interesse, e se confirmadas todos os requisitos envie-me seu interesse em candidatar-se paa a vaga em questão.
